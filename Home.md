@@ -1,1 +1,3 @@
-Welcome to the sns wiki!
+Welcome to the Symbols 'n' Stuff wiki!
+
+[[Symbols 'n' Stuff]]
