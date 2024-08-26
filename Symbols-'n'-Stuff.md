@@ -5,16 +5,16 @@ Adding a symbol is a simple process that generally takes one of two forms depend
 To add one or more keybind symbols:
 ```
 val myKeybinds = SymbolTextContent.of("key.sneak", "key.use")    //provides a MutableText instance with the symbols
-val myText = Text.translatable("my.translation.key", myKeybinds  //inserts the symbol text into a lang text
+val myText = Text.translatable("my.translation.key", myKeybinds) //inserts the symbol text into a lang text
 ```
 Any other method of adding the symbol text, like `append` would also work.
 
 ### Symbol
 For symbols that aren't keybinds, refer to the `SymbolMap` to find the symbol(s) you want. If you know the symbol string id, you can refer to a symbol with that like above.
 ```
-val symbol = SymbolMap.INFO                                      //the symbol enum constant you want
-val mySymbol = SymbolTextContent.of(symbol)                      //provides a MutableText instance with the symbol
-val myText = Text.translatable("my.translation.key", mySymbol  //inserts the symbol text into a lang text
+val symbol = SymbolMap.INFO                                     //the symbol enum constant you want
+val mySymbol = SymbolTextContent.of(symbol)                     //provides a MutableText instance with the symbol
+val myText = Text.translatable("my.translation.key", mySymbol)  //inserts the symbol text into a lang text
 ```
 Any other method of adding the symbol text, like `append` would also work.
 
