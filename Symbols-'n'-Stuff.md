@@ -18,5 +18,5 @@ val myText = Text.translatable("my.translation.key", mySymbol)  //inserts the sy
 ```
 Any other method of adding the symbol text, like `append` would also work.
 
-# Requesting new symbol
-Symbols 'n' Stuff has a lot of room for new symbols! If you have a project where you want to use SnS, but the symbols you want don't exist yet, open an issue with the symbols you want, why you want them, etc. and I'll see if they are feasible to add!
+# Requesting new symbols
+Symbols 'n' Stuff has a lot of room for new symbols! If you have a project where you want to use SnS, but the symbols you want don't exist yet, open an issue with the symbols you want, why you want them, etc. and I'll see if they are feasible to add! There is no guarantee I'll be able to add them.
