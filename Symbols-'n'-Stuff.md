@@ -18,5 +18,20 @@ val myText = Text.translatable("my.translation.key", mySymbol)  //inserts the sy
 ```
 Any other method of adding the symbol text, like `append` would also work.
 
+# Adding Symbols to JSON
+For 1.21+, SnS integrates directly into `Text` serialization; you can define symbols from JSON just like vanilla mincraft text!
+
+[How to create vanilla text in JSON](https://minecraft.wiki/w/Raw_JSON_text_format)
+
+To create a symbol text component in json, simply use or add a JSON object like so:
+```
+{
+  "ids": [
+    "your.symbol.ids.here",
+    "keybind.name.also.works"
+  ]
+}
+```
+
 # Requesting new symbols
 Symbols 'n' Stuff has a lot of room for new symbols! If you have a project where you want to use SnS, but the symbols you want don't exist yet, open an issue with the symbols you want, why you want them, etc. and I'll see if they are feasible to add! There is no guarantee I'll be able to add them.
